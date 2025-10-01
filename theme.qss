@@ -1,0 +1,150 @@
+/*
+ * LanServeGUI - Red & Black Theme
+ *
+ * Palette:
+ *   - Red: #C62828
+ *   - Black: #0B0B0B
+ *   - Near White: #E0E0E0
+ *   - Dark Gray: #1C1C1C
+ */
+
+QWidget {
+    background-color: #0B0B0B;
+    color: #E0E0E0;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 10pt;
+}
+
+QMainWindow {
+    background-color: #0B0B0B;
+}
+
+/* --- Sidebar --- */
+#sidebar {
+    background-color: #1C1C1C;
+    border-right: 1px solid #C62828;
+}
+
+#sidebar QPushButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    padding: 10px;
+    text-align: left;
+    border-radius: 4px;
+}
+
+#sidebar QPushButton:hover {
+    background-color: #2a2a2a;
+}
+
+#sidebar QPushButton:pressed {
+    background-color: #C62828;
+    color: #FFFFFF;
+}
+
+/* --- Main Content --- */
+QFrame#statusFrame {
+    background-color: #1C1C1C;
+    border-radius: 4px;
+    border: 1px solid #333333;
+    padding: 5px;
+}
+
+QLabel {
+    background-color: transparent;
+}
+
+QLineEdit, QComboBox, QTextEdit {
+    background-color: #1C1C1C;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QLineEdit:focus, QComboBox:focus, QTextEdit:focus {
+    border: 1px solid #C62828;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow.png); /* A placeholder, Qt might provide one */
+}
+
+QPushButton {
+    background-color: #333333;
+    color: #E0E0E0;
+    border: 1px solid #444444;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+QPushButton:hover {
+    background-color: #454545;
+    border-color: #555555;
+}
+
+QPushButton:pressed {
+    background-color: #2a2a2a;
+}
+
+/* Primary action button */
+QPushButton#startButton, .QPushButton#start_button_side {
+    background-color: #C62828;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+QPushButton#startButton:hover, .QPushButton#start_button_side:hover {
+    background-color: #D32F2F; /* Lighter red */
+}
+
+QPushButton#startButton:disabled, .QPushButton#start_button_side:disabled {
+    background-color: #5a2e2e;
+    color: #a0a0a0;
+}
+
+/* Stop button */
+QPushButton#stopButton, .QPushButton#stop_button_side {
+    background-color: #0B0B0B;
+    border: 1px solid #C62828;
+    color: #C62828;
+    font-weight: bold;
+}
+
+QPushButton#stopButton:hover, .QPushButton#stop_button_side:hover {
+    background-color: #2a2a2a;
+}
+
+QPushButton#stopButton:disabled, .QPushButton#stop_button_side:disabled {
+    background-color: #1C1C1C;
+    border-color: #555;
+    color: #555;
+}
+
+
+QCheckBox {
+    spacing: 5px;
+}
+
+QCheckBox::indicator {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #C62828;
+    border-radius: 3px;
+}
+
+QCheckBox::indicator:unchecked {
+    background-color: #1C1C1C;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #C62828;
+    image: url(checkmark.png); /* Placeholder */
+}
+
+QMessageBox {
+    background-color: #1C1C1C;
+}
